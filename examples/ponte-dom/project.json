@@ -1,0 +1,195 @@
+{
+  "title": "Ponte Dom",
+  "language": "it",
+  "scenes": [
+    {
+      "id": "01",
+      "duration": 5,
+      "speaker": "woman, Stefano",
+      "dialogue": "Buongiorno Stefano. — Buongiorno a te.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "02",
+      "duration": 12,
+      "speaker": "woman",
+      "dialogue": "Ti ho invitato qui perché vorrei che ci illustrassi più a fondo il portale Ponte Dom e l'opportunità di raggiungere nuovi clienti in Polonia.",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "03",
+      "duration": 13,
+      "speaker": "woman, Stefano",
+      "dialogue": "Le agenzie immobiliari hanno sicuramente alcune domande pratiche. Vorrei porti quelle che, secondo me, sono le più importanti. — Certamente. Sono domande assolutamente legittime. Il nostro obiettivo è proprio rendere la collaborazione semplice, chiara e vantaggiosa per le agenzie.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "04",
+      "duration": 12,
+      "speaker": "woman",
+      "dialogue": "Partiamo da una questione molto pratica. I clienti polacchi parlano italiano oppure le agenzie devono necessariamente conoscere il polacco?",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "05",
+      "duration": 13,
+      "speaker": "Stefano",
+      "dialogue": "Non necessariamente. Alcuni clienti polacchi parlano inglese, altri preferiscono comunicare direttamente nella propria lingua. È una cosa del tutto normale.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "06",
+      "duration": 13,
+      "speaker": "Stefano",
+      "dialogue": "Proprio per questo, il team di Ponte Dom può fornire supporto in lingua polacca quando necessario, aiutando l'agenzia nella comunicazione con il potenziale cliente.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "07",
+      "duration": 12,
+      "speaker": "woman, Stefano",
+      "dialogue": "Quindi non è necessario avere già una struttura interna che parli polacco? — Esatto. L'obiettivo è rendere questo passaggio il più semplice possibile.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "08",
+      "duration": 11,
+      "speaker": "woman",
+      "dialogue": "Passiamo alla pubblicazione degli immobili. Come funziona concretamente? Dobbiamo caricare ogni annuncio manualmente?",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "09",
+      "duration": 11,
+      "speaker": "Stefano",
+      "dialogue": "Inizialmente sì. La prima fase prevede il caricamento manuale degli immobili, così possiamo organizzare correttamente le schede e verificare che tutte le informazioni siano complete.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "10",
+      "duration": 11,
+      "speaker": "Stefano",
+      "dialogue": "Stiamo però lavorando ai collegamenti tra Ponte Dom e i CRM delle agenzie, per rendere la pubblicazione e l'aggiornamento degli annunci molto più semplici.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "11",
+      "duration": 11,
+      "speaker": "woman, Stefano",
+      "dialogue": "E quando saranno disponibili questi collegamenti? — Il nostro obiettivo è attivarli il prima possibile, idealmente già nei primi giorni dall'inizio della collaborazione.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "12",
+      "duration": 11,
+      "speaker": "woman, Stefano",
+      "dialogue": "E l'agenzia mantiene il controllo sugli immobili da pubblicare? — Assolutamente. È l'agenzia a decidere quali immobili rendere visibili sul portale.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "13",
+      "duration": 11,
+      "speaker": "woman",
+      "dialogue": "Arriviamo a un altro aspetto fondamentale per qualsiasi agenzia: i costi. Quanto costa partecipare a Ponte Dom?",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "14",
+      "duration": 11,
+      "speaker": "Stefano",
+      "dialogue": "La formula è molto semplice: l'abbonamento costa 200 euro al mese e permette all'agenzia di pubblicare un numero illimitato di immobili.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "15",
+      "duration": 11,
+      "speaker": "Stefano",
+      "dialogue": "Non ci sono altri costi obbligatori di pubblicazione, contributi pubblicitari aggiuntivi o commissioni sulle vendite.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "16",
+      "duration": 12,
+      "speaker": "woman, Stefano",
+      "dialogue": "E se un'agenzia avesse bisogno di un servizio particolare o di un supporto aggiuntivo? — Può parlarne direttamente con noi. Valuteremo insieme la richiesta e cercheremo di trovare la soluzione più adatta.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "17",
+      "duration": 12,
+      "speaker": "woman",
+      "dialogue": "Un'altra cosa importante riguarda le traduzioni. Dobbiamo preparare noi gli annunci anche in polacco e in inglese?",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "18",
+      "duration": 12,
+      "speaker": "Stefano",
+      "dialogue": "No, assolutamente. L'agenzia deve fornirci il contenuto originale in italiano. Alle traduzioni pensiamo noi.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "19",
+      "duration": 12,
+      "speaker": "Stefano",
+      "dialogue": "Gestiamo noi le versioni in polacco e in inglese, così gli annunci possono essere consultati anche da chi non conosce l'italiano.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "20",
+      "duration": 12,
+      "speaker": "Stefano",
+      "dialogue": "Ma non si tratta soltanto di tradurre le parole. Vogliamo adattare i contenuti alla sensibilità e alle aspettative del pubblico polacco.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "21",
+      "duration": 12,
+      "speaker": "woman, Stefano",
+      "dialogue": "Quindi anche il modo di presentare un immobile viene pensato per il mercato polacco? — Esattamente. Vogliamo aiutare il cliente a capire non soltanto l'immobile, ma anche il valore dell'opportunità che sta valutando.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "22",
+      "duration": 12,
+      "speaker": "woman",
+      "dialogue": "Un'ultima domanda: Ponte Dom si concentra soltanto sulle località italiane più conosciute dai polacchi oppure vuole coprire tutto il territorio nazionale?",
+      "image": "media/woman.jpg"
+    },
+    {
+      "id": "23",
+      "duration": 13,
+      "speaker": "Stefano",
+      "dialogue": "Il nostro obiettivo è valorizzare tutta l'Italia. Non vogliamo limitarci alle destinazioni già famose: ogni regione può offrire opportunità interessanti.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "24",
+      "duration": 13,
+      "speaker": "Stefano",
+      "dialogue": "Dal mare alla montagna, dai laghi ai borghi storici, vogliamo accompagnare i compratori polacchi alla scoperta di luoghi che magari non conoscono ancora.",
+      "image": "media/stefano.jpg"
+    },
+    {
+      "id": "25",
+      "duration": 12,
+      "speaker": "woman, Stefano",
+      "dialogue": "Quindi anche le agenzie che lavorano in zone meno conosciute possono trovare spazio? — Certamente. L'Italia è bella tutta, e ogni territorio merita di essere scoperto.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "26",
+      "duration": 10,
+      "speaker": "woman, Stefano",
+      "dialogue": "Direi che abbiamo chiarito molti aspetti importanti. — Assolutamente. E per le agenzie interessate, il passo successivo è molto semplice.",
+      "image": "media/two-shot.jpg"
+    },
+    {
+      "id": "27",
+      "duration": 10,
+      "speaker": "Stefano",
+      "dialogue": "Visita pontedom.pl, scopri il progetto e registrati. Ti aspettiamo su Ponte Dom!",
+      "image": "media/stefano.jpg"
+    }
+  ]
+}
