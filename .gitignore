@@ -1,0 +1,9 @@
+workspace/
+output/
+media/
+.venv/
+__pycache__/
+*.wav
+*.mp4
+*.jpg
+*.png
